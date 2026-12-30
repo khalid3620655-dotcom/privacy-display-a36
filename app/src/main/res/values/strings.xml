@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Privacy Display A36</string>
+    <string name="app_subtitle">حماية شاشة ذكية مستوحاة من Galaxy S26 Ultra</string>
+    <string name="device_badge">Galaxy A36 · AMOLED</string>
+
+    <string name="tile_label">Privacy Display</string>
+    <string name="state_off">مغلق</string>
+    <string name="state_on">شغّال</string>
+
+    <!-- Preview -->
+    <string name="preview_badge">معاينة مباشرة</string>
+    <string name="preview_bank_title">الرصيد المتاح</string>
+    <string name="preview_bank_amount">48,250.00 ج.م</string>
+    <string name="preview_chat_sender">أحمد · واتساب</string>
+    <string name="preview_chat_msg">كود التأكيد بتاعك: 749-215</string>
+    <string name="preview_hint_filter">الفلتر بيطبق مباشرة بنفس الإعدادات على كل التطبيقات</string>
+    <string name="preview_hint_curtain">اسحب المقبض الجانبي لتحريك نافذة القراءة، واضغط مرتين للإيقاف 5 ثواني</string>
+    <string name="preview_hint_maximum">أقصى حماية: خطوط رأسية كثيفة + تعتيم جانبي قوي</string>
+
+    <!-- Master toggle -->
+    <string name="master_title">تشغيل Privacy Display</string>
+    <string name="master_desc_on">الحماية شغّالة الآن فوق الشاشة</string>
+    <string name="master_desc_off">اضغط لتفعيل فلتر الخصوصية فوراً</string>
+
+    <!-- ML Kit Camera Guard -->
+    <string name="section_camera_guard">كشف المتطفلين بالكاميرا الأمامية (ML Kit)</string>
+    <string name="guard_mandatory_badge">ميزة أساسية · على الجهاز فقط</string>
+    <string name="guard_title">حارس الكاميرا ضد التطفل</string>
+    <string name="guard_desc">لو ML Kit اكتشف وش تاني بيبص على الشاشة، يغمّقها أو ينبهك باهتزاز</string>
+    <string name="guard_status_idle">الحالة: متوقف — فعّل الحماية أو اضغط تجربة</string>
+    <string name="guard_status_scanning_zero">بيفحص الآن: مفيش وجوه ظاهرة</string>
+    <string name="guard_status_scanning_one">آمن الآن: وجه واحد فقط (أنت)</string>
+    <string name="guard_status_intruder">تحذير: تم رصد %1$d وجوه أمام الشاشة!</string>
+    <string name="guard_action_label">عند اكتشاف شخص تاني:</string>
+    <string name="guard_action_both">تعتيم + اهتزاز</string>
+    <string name="guard_action_darken">تعتيم فقط</string>
+    <string name="guard_action_vibrate">اهتزاز فقط</string>
+    <string name="guard_sensitivity_label">حساسية الكشف:</string>
+    <string name="guard_sens_normal">عادي (بيبص للشاشة)</string>
+    <string name="guard_sens_high">عالية (أي وش تاني)</string>
+    <string name="guard_hold_label">مدة إبقاء التعتيم بعد ما يمشي</string>
+    <string name="guard_hold_value">%1$d ثوانٍ</string>
+    <string name="guard_pill_switch">إظهار شريط تنبيه \"تم رصد متطفل\"</string>
+    <string name="guard_test_start">تجربة كشف الوجوه الآن</string>
+    <string name="guard_test_stop">إيقاف التجربة</string>
+    <string name="guard_privacy_note">كل التحليل بيتم محلياً بالكامل على الموبايل بدون تصوير أو حفظ أي صور أو إنترنت.</string>
+
+    <!-- Modes -->
+    <string name="section_mode">نمط الحماية</string>
+    <string name="mode_filter">فلتر كامل</string>
+    <string name="mode_curtain">ستارة قراءة</string>
+    <string name="mode_maximum">حماية قصوى</string>
+
+    <!-- Customization -->
+    <string name="section_customize">تخصيص الشاشة</string>
+    <string name="opacity_label">شدة التعتيم</string>
+    <string name="opacity_value">%1$d%%</string>
+    <string name="opacity_safe_note">الحد الأقصى 78%% لضمان إن اللمس والأزرار يشتغلوا بدون مشاكل في أندرويد 15/16</string>
+    <string name="pattern_label">نمط الخصوصية</string>
+    <string name="pattern_none">بدون</string>
+    <string name="pattern_vertical">خطوط رأسية</string>
+    <string name="pattern_horizontal">خطوط أفقية</string>
+    <string name="pattern_grid">شبكة دقيقة</string>
+    <string name="density_label">كثافة الخطوط</string>
+    <string name="density_value">%1$d / 5</string>
+    <string name="tone_label">درجة اللون</string>
+    <string name="tone_black">أسود AMOLED</string>
+    <string name="tone_slate">داكن هادئ</string>
+    <string name="tone_warm">دافئ مسائي</string>
+    <string name="curtain_height_label">ارتفاع نافذة القراءة الواضحة</string>
+    <string name="curtain_dim_label">تعتيم الستارة العلوية والسفلية</string>
+
+    <!-- Auto Conditions -->
+    <string name="section_conditions">شروط التشغيل التلقائي (زي S26)</string>
+    <string name="cond_apps_title">تشغيل تلقائي لتطبيقات محددة</string>
+    <string name="cond_apps_count_zero">مفيش تطبيقات مختارة بعد — اضغط للاختيار</string>
+    <string name="cond_apps_count">%1$d تطبيق محدد للحماية التلقائية</string>
+    <string name="cond_apps_btn">اختيار</string>
+    <string name="cond_pwd_title">عند إدخال كلمة السر أو PIN</string>
+    <string name="cond_pwd_desc">تفعيل تلقائي لما تركّز على خانة باسورد</string>
+    <string name="cond_notif_title">إخفاء الإشعارات المنبثقة</string>
+    <string name="cond_notif_desc">تغطية الجزء العلوي مؤقتاً وقت وصول إشعار</string>
+    <string name="cond_lock_title">إيقاف على شاشة القفل</string>
+    <string name="cond_lock_desc">عشان بصمة الشاشة في Galaxy A36 تشتغل فوراً بدون أي إعاقة</string>
+
+    <!-- Permissions & Setup -->
+    <string name="section_permissions">الصلاحيات والإعداد السريع</string>
+    <string name="perm_overlay">الظهور فوق التطبيقات الأخرى</string>
+    <string name="perm_overlay_req">أساسي</string>
+    <string name="perm_camera">الكاميرا الأمامية (كشف المتطفلين ML Kit)</string>
+    <string name="perm_camera_req">أساسي</string>
+    <string name="perm_notifications">إرسال الإشعارات</string>
+    <string name="perm_notifications_req">أساسي</string>
+    <string name="perm_accessibility">إمكانية الوصول (التشغيل التلقائي للتطبيقات)</string>
+    <string name="perm_accessibility_opt">اختياري</string>
+    <string name="perm_notif_listener">قراءة حدث الإشعارات (لإخفاء المنبثق)</string>
+    <string name="perm_notif_listener_opt">اختياري</string>
+    <string name="perm_battery">استثناء من توفير البطارية في One UI</string>
+    <string name="perm_battery_opt">مهم لـ A36</string>
+    <string name="perm_granted">مفعّل</string>
+    <string name="perm_grant">تفعيل</string>
+    <string name="add_tile_button">إضافة زر لشريط الإعدادات السريعة</string>
+    <string name="add_tile_added">تمت إضافة الزر بنجاح</string>
+    <string name="add_tile_exists">الزر موجود بالفعل في الشريط</string>
+    <string name="add_tile_manual">افتح الشريط العلوي واضغط تعديل لإضافة Privacy Display</string>
+
+    <!-- Hardware Note -->
+    <string name="hardware_note_title">ملاحظة تقنية مهمة لـ Galaxy A36</string>
+    <string name="hardware_note_body">ميزة Privacy Display في S26 Ultra فيها طبقة هاردوير داخل الشاشة (Flex Magic Pixel) بتوجه الضوء للأمام. على A36 التطبيق ده بيقدم أقوى بديل سوفتوير: كشف متطفلين بالكاميرا الأمامية بـ ML Kit + تعتيم AMOLED + خطوط خصوصية + ستارة قراءة + إخفاء إشعارات.</string>
+
+    <!-- App Picker -->
+    <string name="select_apps_title">التطبيقات المحمية</string>
+    <string name="search_apps_hint">ابحث عن تطبيق (واتساب، بنك، إنستاباي…)</string>
+    <string name="save_selection">حفظ (%1$d)</string>
+
+    <!-- Overlay / Notifications / Accessibility -->
+    <string name="notification_channel_name">خدمة Privacy Display</string>
+    <string name="notification_channel_desc">تشغيل فلتر الخصوصية وحارس الكاميرا الأمامية في الخلفية</string>
+    <string name="notif_status_active">شغّال · %1$s</string>
+    <string name="notif_status_active_guard">شغّال · %1$s + حارس ML Kit</string>
+    <string name="notif_status_auto">تشغيل تلقائي · %1$s</string>
+    <string name="notif_status_paused">متوقف مؤقتاً (5 ثوانٍ)</string>
+    <string name="notif_status_intruder">⚠️ تم رصد متطفل — الشاشة مؤمّنة</string>
+    <string name="action_switch_mode">تبديل النمط</string>
+    <string name="action_turn_off">إيقاف</string>
+    <string name="curtain_handle_desc">مقبض تحريك ستارة القراءة</string>
+    <string name="notification_mask_text">إشعار مخفي للخصوصية — اضغط للإظهار</string>
+    <string name="intruder_pill_text">⚠️ تم رصد %1$d وجوه — اضغط للفك المؤقت</string>
+
+    <string name="accessibility_service_label">Privacy Display – تشغيل تلقائي</string>
+    <string name="accessibility_service_description">يُستخدم فقط لمعرفة اسم التطبيق المفتوح والتركيز على خانة كلمة السر لتفعيل فلتر الخصوصية تلقائياً. لا يقرأ أي محتوى أو نصوص على الشاشة.</string>
+    <string name="notification_listener_label">Privacy Display – إخفاء الإشعارات</string>
+    <string name="need_overlay_perm">لازم تفعّل صلاحية \"الظهور فوق التطبيقات\" الأول</string>
+    <string name="need_camera_perm">لازم تسمح بصلاحية الكاميرا عشان كشف المتطفلين يشتغل</string>
+    <string name="camera_error_toast">تعذر تشغيل الكاميرا الأمامية: %1$s</string>
+    <string name="accessibility_disclosure">ملاحظة خصوصية: خدمة إمكانية الوصول تُستخدم فقط لمعرفة التطبيق المفتوح أو وجود خانة كلمة سر لتشغيل الحماية تلقائياً، ولا تقرأ أو تحفظ أي نصوص.</string>
+    <string name="dialog_ok">متابعة للإعدادات</string>
+    <string name="dialog_cancel">إلغاء</string>
+</resources>

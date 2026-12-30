@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Privacy Display A36</string>
+    <string name="app_subtitle">Smart screen privacy inspired by Galaxy S26 Ultra</string>
+    <string name="device_badge">Galaxy A36 · AMOLED</string>
+
+    <string name="tile_label">Privacy Display</string>
+    <string name="state_off">Off</string>
+    <string name="state_on">On</string>
+
+    <string name="preview_badge">Live Preview</string>
+    <string name="preview_bank_title">Available Balance</string>
+    <string name="preview_bank_amount">EGP 48,250.00</string>
+    <string name="preview_chat_sender">Ahmed · WhatsApp</string>
+    <string name="preview_chat_msg">Your verification code: 749-215</string>
+    <string name="preview_hint_filter">This exact filter renders over every app with touch pass-through</string>
+    <string name="preview_hint_curtain">Drag the edge handle to move the reading band; double-tap to peek 5s</string>
+    <string name="preview_hint_maximum">Maximum Privacy: dense vertical louvers + strong side vignette</string>
+
+    <string name="master_title">Enable Privacy Display</string>
+    <string name="master_desc_on">Privacy shield is active over your screen</string>
+    <string name="master_desc_off">Tap to activate your screen shield right now</string>
+
+    <string name="section_camera_guard">Front-Camera Anti-Peek (ML Kit)</string>
+    <string name="guard_mandatory_badge">Core Feature · On-Device Only</string>
+    <string name="guard_title">Intruder Detection Guard</string>
+    <string name="guard_desc">When ML Kit detects a second face looking at your screen, darken it or vibrate</string>
+    <string name="guard_status_idle">Status: Stopped — enable shield or tap Test</string>
+    <string name="guard_status_scanning_zero">Scanning: No faces in view</string>
+    <string name="guard_status_scanning_one">Safe: Only 1 face detected (you)</string>
+    <string name="guard_status_intruder">Alert: %1$d faces detected looking at screen!</string>
+    <string name="guard_action_label">When a second face is detected:</string>
+    <string name="guard_action_both">Darken + Vibrate</string>
+    <string name="guard_action_darken">Darken only</string>
+    <string name="guard_action_vibrate">Vibrate only</string>
+    <string name="guard_sensitivity_label">Detection sensitivity:</string>
+    <string name="guard_sens_normal">Normal (facing screen)</string>
+    <string name="guard_sens_high">High (any 2nd face)</string>
+    <string name="guard_hold_label">Keep screen darkened after peeker leaves</string>
+    <string name="guard_hold_value">%1$d sec</string>
+    <string name="guard_pill_switch">Show \"Intruder detected\" alert pill</string>
+    <string name="guard_test_start">Test Face Detection Live</string>
+    <string name="guard_test_stop">Stop Live Test</string>
+    <string name="guard_privacy_note">100% on-device processing. No photos or video are ever saved or sent anywhere.</string>
+
+    <string name="section_mode">Protection Mode</string>
+    <string name="mode_filter">Full Filter</string>
+    <string name="mode_curtain">Reading Curtain</string>
+    <string name="mode_maximum">Max Privacy</string>
+
+    <string name="section_customize">Display Tuning</string>
+    <string name="opacity_label">Filter Intensity</string>
+    <string name="opacity_value">%1$d%%</string>
+    <string name="opacity_safe_note">Capped at 78%% so Android 15/16 keeps all buttons &amp; dialogs clickable</string>
+    <string name="pattern_label">Privacy Pattern</string>
+    <string name="pattern_none">None</string>
+    <string name="pattern_vertical">Vertical Louvers</string>
+    <string name="pattern_horizontal">Horizontal</string>
+    <string name="pattern_grid">Micro Grid</string>
+    <string name="density_label">Line Density</string>
+    <string name="density_value">%1$d / 5</string>
+    <string name="tone_label">Tint Tone</string>
+    <string name="tone_black">AMOLED Black</string>
+    <string name="tone_slate">Soft Slate</string>
+    <string name="tone_warm">Warm Night</string>
+    <string name="curtain_height_label">Clear reading window height</string>
+    <string name="curtain_dim_label">Top &amp; bottom shade darkness</string>
+
+    <string name="section_conditions">Auto-Activation Conditions (S26-style)</string>
+    <string name="cond_apps_title">Auto-enable for selected apps</string>
+    <string name="cond_apps_count_zero">No apps selected yet — tap Choose</string>
+    <string name="cond_apps_count">%1$d app(s) selected for auto protection</string>
+    <string name="cond_apps_btn">Choose</string>
+    <string name="cond_pwd_title">PIN, pattern &amp; password fields</string>
+    <string name="cond_pwd_desc">Auto-activate when focusing a password input</string>
+    <string name="cond_notif_title">Hide notification pop-ups</string>
+    <string name="cond_notif_desc">Temporarily cover top banner when alerts arrive</string>
+    <string name="cond_lock_title">Pause on lock screen</string>
+    <string name="cond_lock_desc">Keeps Galaxy A36 in-display fingerprint unlock effortless</string>
+
+    <string name="section_permissions">Permissions &amp; Quick Setup</string>
+    <string name="perm_overlay">Display over other apps</string>
+    <string name="perm_overlay_req">Required</string>
+    <string name="perm_camera">Front camera (ML Kit anti-peek)</string>
+    <string name="perm_camera_req">Required</string>
+    <string name="perm_notifications">Notifications</string>
+    <string name="perm_notifications_req">Required</string>
+    <string name="perm_accessibility">Accessibility (auto app/password triggers)</string>
+    <string name="perm_accessibility_opt">Optional</string>
+    <string name="perm_notif_listener">Notification access (pop-up shield)</string>
+    <string name="perm_notif_listener_opt">Optional</string>
+    <string name="perm_battery">One UI unrestricted battery</string>
+    <string name="perm_battery_opt">A36 tip</string>
+    <string name="perm_granted">Active</string>
+    <string name="perm_grant">Allow</string>
+    <string name="add_tile_button">Add Tile to Quick Panel</string>
+    <string name="add_tile_added">Tile added to Quick Panel</string>
+    <string name="add_tile_exists">Tile is already in your Quick Panel</string>
+    <string name="add_tile_manual">Swipe down Quick Panel and edit buttons to add Privacy Display</string>
+
+    <string name="hardware_note_title">Galaxy A36 Hardware Note</string>
+    <string name="hardware_note_body">S26 Ultra uses Flex Magic Pixel OLED hardware to physically narrow viewing angles. On Galaxy A36, this app delivers the strongest software alternative: ML Kit front-camera intruder detection, AMOLED louvers, reading curtain, and notification hiding.</string>
+
+    <string name="select_apps_title">Protected Apps</string>
+    <string name="search_apps_hint">Search apps (WhatsApp, bank, InstaPay…)</string>
+    <string name="save_selection">Save (%1$d)</string>
+
+    <string name="notification_channel_name">Privacy Display Service</string>
+    <string name="notification_channel_desc">Keeps privacy overlay and ML Kit anti-peek guard running</string>
+    <string name="notif_status_active">Active · %1$s</string>
+    <string name="notif_status_active_guard">Active · %1$s + ML Kit Guard</string>
+    <string name="notif_status_auto">Auto · %1$s</string>
+    <string name="notif_status_paused">Paused briefly (5s)</string>
+    <string name="notif_status_intruder">⚠️ Intruder detected — screen shielded</string>
+    <string name="action_switch_mode">Switch mode</string>
+    <string name="action_turn_off">Turn off</string>
+    <string name="curtain_handle_desc">Reading curtain drag handle</string>
+    <string name="notification_mask_text">Notification hidden for privacy — tap to reveal</string>
+    <string name="intruder_pill_text">⚠️ %1$d faces detected — tap to dismiss</string>
+
+    <string name="accessibility_service_label">Privacy Display – Auto Triggers</string>
+    <string name="accessibility_service_description">Used only to detect the foreground app package and password field focus to auto-enable Privacy Display. Does not read screen text or content.</string>
+    <string name="notification_listener_label">Privacy Display – Notification Shield</string>
+    <string name="need_overlay_perm">Please grant \"Display over other apps\" first</string>
+    <string name="need_camera_perm">Please grant Camera permission for intruder detection</string>
+    <string name="camera_error_toast">Could not start front camera: %1$s</string>
+    <string name="accessibility_disclosure">Privacy notice: Accessibility is used strictly to check which app is open or if a password field is focused for auto-shielding. No screen text is ever read or stored.</string>
+    <string name="dialog_ok">Continue to Settings</string>
+    <string name="dialog_cancel">Cancel</string>
+</resources>

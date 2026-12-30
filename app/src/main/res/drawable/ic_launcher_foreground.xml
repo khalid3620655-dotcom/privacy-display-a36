@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer shield -->
+    <path
+        android:fillColor="#FF3B82F6"
+        android:pathData="M54,24L31,34v16c0,14.8 9.8,28.5 23,32c13.2,-3.5 23,-17.2 23,-32V34L54,24z" />
+    <path
+        android:fillColor="#FF0A1220"
+        android:pathData="M54,29L35.5,37.2v12.8c0,12 7.8,23.2 18.5,26.3c10.7,-3.1 18.5,-14.3 18.5,-26.3V37.2L54,29z" />
+    <!-- Eye shape -->
+    <path
+        android:fillColor="#FF93C5FD"
+        android:pathData="M41,51.5C44,46.2 48.6,43.5 54,43.5c5.4,0 10,2.7 13,8c-3,5.3 -7.6,8 -13,8C48.6,59.5 44,56.8 41,51.5z" />
+    <path
+        android:fillColor="#FF0A1220"
+        android:pathData="M54,47.5a4,4 0 1,0 0,8a4,4 0 1,0 0,-8z" />
+    <!-- Diagonal privacy slash -->
+    <path
+        android:pathData="M41,63L67,39"
+        android:strokeWidth="3.6"
+        android:strokeLineCap="round"
+        android:strokeColor="#FF60A5FA" />
+</vector>
